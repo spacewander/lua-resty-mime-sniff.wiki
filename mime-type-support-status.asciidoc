@@ -1,0 +1,33 @@
+Currently support mime types:
+|==========================
+|Extension | MIME Type
+|   | application/octet-stream
+| .ogx   | application/ogg
+| .pdf   | application/pdf
+| .ps  | application/postscript
+|  .7z  | application/x-7z-compressed
+|  .bz  | application/x-bzip
+|  .bz2  | application/x-bzip2
+|  .gz  | application/x-gzip
+|  .rar  | application/x-rar-compressed
+|  .tar  | application/x-tar
+|  .zip  | application/zip
+|  .aiff  | audio/aiff
+|  .au  | audio/basic
+|  .mid .midi  | audio/midi
+|  .mpeg .mp3  | audio/mpeg
+|  .wav  | audio/wave
+|  .bmp  | image/bmp
+|  .gif  | image/gif
+| .jpg .jpeg   | image/jpeg
+|  .png  | image/png
+|  .tiff  | image/tiff
+|  .ico  | image/vnd.microsoft.icon
+|  .webpn  | image/webp
+|  .htm .html  | text/html
+|   | text/plain
+|  .xml  | text/xml
+|  .mp4  | video/mp4
+|  .webm  | video/webm
+|  .avi  | video/x-msvideo
+|==========================
