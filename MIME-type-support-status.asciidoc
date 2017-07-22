@@ -38,5 +38,5 @@ Currently supported mime types:
 |  .xml  | text/xml
 |  .mp4  | video/mp4
 |  .webm  | video/webm
-|  .avi  | video/x-msvideo
+|  .avi  | video/x-msvideo, video/avi
 |==========================
