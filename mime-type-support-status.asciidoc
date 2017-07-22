@@ -1,4 +1,12 @@
-Currently support mime types:
+Not all MIME types have recognizable pattern. Some MIME types require double-check.
+For example, to detect if the MIME type of given data is `application/json`, you need to:
+
+1. check whether its MIME type is `text/plain` or not with our API.
+2. make sure the data is not too large.
+3. try to decode it as json.
+
+---
+Currently supported mime types:
 |==========================
 |Extension | MIME Type
 |   | application/octet-stream
