@@ -30,6 +30,7 @@ Currently supported mime types:
 | .jpg .jpeg   | image/jpeg
 |  .png  | image/png
 |  .tiff  | image/tiff
+|  .svg  | image/svg+xml
 |  .ico  | image/vnd.microsoft.icon
 |  .webpn  | image/webp
 |  .htm .html  | text/html
