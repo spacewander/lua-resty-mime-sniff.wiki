@@ -29,8 +29,8 @@ Currently supported mime types:
 |  .gif  | image/gif
 | .jpg .jpeg   | image/jpeg
 |  .png  | image/png
-|  .tiff  | image/tiff
 |  .svg  | image/svg+xml
+|  .tiff  | image/tiff
 |  .ico  | image/vnd.microsoft.icon
 |  .webpn  | image/webp
 |  .htm .html  | text/html
